@@ -29,6 +29,10 @@ STYLE = {
         "văn khảo luận khoa học đại chúng thế kỷ 19, điềm tĩnh, dứt khoát, "
         "nhiều câu khẳng định ngắn; tránh giọng dịch máy"
     ),
+    "dream-psychology": (
+        "văn giảng giải khoa học, rõ ràng, nhiều ví dụ lâm sàng, "
+        "giữ giọng một bác sĩ đang dẫn người đọc từng bước; không dùng từ Hán Việt khi có từ thuần Việt"
+    ),
     "the-prince": (
         "văn chính luận Phục hưng, sắc gọn, lạnh lùng, nhiều câu ngắn và mệnh lệnh; "
         "giữ chất sổ tay chỉ dẫn"
@@ -135,7 +139,7 @@ def main() -> int:
     ap.add_argument("--plan", action="store_true")
     args = ap.parse_args()
 
-    slugs = args.book or ["the-law", "the-crowd", "the-prince"]
+    slugs = args.book or ["the-law", "the-crowd", "the-prince", "dream-psychology"]
     jobs: list[dict] = []
     for slug in slugs:
         book, index = load_book(slug)

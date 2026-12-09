@@ -14,6 +14,7 @@ và phát hành theo CC BY-SA 4.0.
 | Luật | Frédéric Bastiat | Kinh tế |
 | Đám đông | Gustave Le Bon | Tâm lý |
 | Quân vương | Niccolò Machiavelli | Lịch sử |
+| Tâm lý học giấc mơ | Sigmund Freud | Tâm lý |
 
 ## Chạy tại máy
 

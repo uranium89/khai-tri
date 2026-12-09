@@ -115,3 +115,13 @@ Sách thứ 4 trở đi: Sprint 02.
 ## 10. Cách làm bản dịch (công bố công khai)
 
 Bản dịch do mô hình ngôn ngữ thực hiện theo từng khối, có bảng thuật ngữ và văn phong thống nhất, sau đó biên tập viên rà soát. Trang `/nguon/` phải nói rõ điều này, không giấu.
+
+## 11. Bổ sung Sprint 02
+
+Thêm một sách vào chủ đề Tâm lý:
+
+| Slug | Tựa Việt | Tác giả | Năm | Chương | Từ nguồn |
+|---|---|---|---|---|---|
+| `dream-psychology` | Tâm lý học giấc mơ | Sigmund Freud | 1920 | 9 | ~51.800 |
+
+Nguồn Project Gutenberg #15489, bản dịch tiếng Anh của M. D. Eder. Không lấy phần giới thiệu của André Tridon. Tác giả mất 1939, tác phẩm thuộc phạm vi công cộng ở Việt Nam và Hoa Kỳ.
