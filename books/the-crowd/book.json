@@ -15,5 +15,62 @@
   "translator": "Khai Trí",
   "translation_year": 2026,
   "license": "CC BY-SA 4.0",
-  "chapters": []
+  "chapters": [
+    {
+      "file": "01",
+      "title": "Thời đại của đám đông"
+    },
+    {
+      "file": "02",
+      "title": "Đặc điểm chung của đám đông. Quy luật tâm lý về sự thống nhất tinh thần của đám đông"
+    },
+    {
+      "file": "03",
+      "title": "Tình cảm và đạo đức của đám đông"
+    },
+    {
+      "file": "04",
+      "title": "Ý tưởng, năng lực lý luận và trí tưởng tượng của đám đông"
+    },
+    {
+      "file": "05",
+      "title": "Hình thái tôn giáo mà mọi niềm tin của đám đông đều mang"
+    },
+    {
+      "file": "06",
+      "title": "Những nhân tố xa của ý kiến và niềm tin nơi đám đông"
+    },
+    {
+      "file": "07",
+      "title": "Những nhân tố trực tiếp của ý kiến nơi đám đông"
+    },
+    {
+      "file": "08",
+      "title": "Người lãnh đạo đám đông và các phương tiện thuyết phục của họ"
+    },
+    {
+      "file": "09",
+      "title": "Giới hạn của sự biến đổi trong niềm tin và ý kiến của đám đông"
+    },
+    {
+      "file": "10",
+      "title": "Phân loại đám đông"
+    },
+    {
+      "file": "11",
+      "title": "Đám đông tội phạm"
+    },
+    {
+      "file": "12",
+      "title": "Bồi thẩm đoàn hình sự"
+    },
+    {
+      "file": "13",
+      "title": "Đám đông cử tri"
+    },
+    {
+      "file": "14",
+      "title": "Nghị viện"
+    }
+  ]
 }

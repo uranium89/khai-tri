@@ -1,0 +1,8 @@
+body { font-family: serif; line-height: 1.6; margin: 0 5%; color: #191713; }
+h1 { font-size: 1.6em; line-height: 1.2; margin: 2em 0 1.2em; font-weight: 600; }
+h2 { font-size: 1.15em; margin: 1.8em 0 .6em; }
+p { margin: 0 0 0.9em; text-indent: 0; }
+blockquote { margin: 1.2em 0; padding-left: 1em; border-left: 2px solid #8C2E1E; color: #555; font-style: italic; }
+hr { border: 0; border-top: 1px solid #bbb; width: 30%; margin: 2em auto; }
+.cover { margin: 0; padding: 0; text-align: center; }
+.cover img { max-width: 100%; max-height: 100%; }

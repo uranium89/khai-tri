@@ -3,162 +3,189 @@
     "file": "01",
     "title_en": "Dedication",
     "part_en": null,
-    "words": 440
+    "words": 440,
+    "title_vi": "Lời đề tặng"
   },
   {
     "file": "02",
     "title_en": "HOW MANY KINDS OF PRINCIPALITIES THERE ARE, AND BY WHAT MEANS THEY ARE ACQUIRED",
     "part_en": null,
-    "words": 118
+    "words": 118,
+    "title_vi": "Có bao nhiêu loại công quốc và cách giành được chúng"
   },
   {
     "file": "03",
     "title_en": "CONCERNING HEREDITARY PRINCIPALITIES",
     "part_en": null,
-    "words": 251
+    "words": 251,
+    "title_vi": "Về công quốc cha truyền con nối"
   },
   {
     "file": "04",
     "title_en": "CONCERNING MIXED PRINCIPALITIES",
     "part_en": null,
-    "words": 3093
+    "words": 3093,
+    "title_vi": "Về công quốc hỗn hợp"
   },
   {
     "file": "05",
     "title_en": "WHY THE KINGDOM OF DARIUS, CONQUERED BY ALEXANDER, DID NOT REBEL AGAINST THE SUCCESSORS OF ALEXANDER AT HIS DEATH",
     "part_en": null,
-    "words": 942
+    "words": 942,
+    "title_vi": "Vì sao vương quốc của Darius bị Alexander chinh phục đã không nổi loạn chống lại những người kế vị Alexander khi ông qua đời"
   },
   {
     "file": "06",
     "title_en": "CONCERNING THE WAY TO GOVERN CITIES OR PRINCIPALITIES WHICH LIVED UNDER THEIR OWN LAWS BEFORE THEY WERE ANNEXED",
     "part_en": null,
-    "words": 437
+    "words": 437,
+    "title_vi": "Về cách cai trị những thành phố hay công quốc vốn sống theo luật riêng trước khi bị sáp nhập"
   },
   {
     "file": "07",
     "title_en": "CONCERNING NEW PRINCIPALITIES WHICH ARE ACQUIRED BY ONE’S OWN ARMS AND ABILITY",
     "part_en": null,
-    "words": 1197
+    "words": 1197,
+    "title_vi": "Về những công quốc mới giành được bằng binh lực và tài năng của chính mình"
   },
   {
     "file": "08",
     "title_en": "CONCERNING NEW PRINCIPALITIES WHICH ARE ACQUIRED EITHER BY THE ARMS OF OTHERS OR BY GOOD FORTUNE",
     "part_en": null,
-    "words": 2726
+    "words": 2726,
+    "title_vi": "Về những công quốc mới giành được bằng binh lực của người khác hoặc nhờ vận may"
   },
   {
     "file": "09",
     "title_en": "CONCERNING THOSE WHO HAVE OBTAINED A PRINCIPALITY BY WICKEDNESS",
     "part_en": null,
-    "words": 1539
+    "words": 1539,
+    "title_vi": "Về những kẻ giành được công quốc bằng sự gian ác"
   },
   {
     "file": "10",
     "title_en": "CONCERNING A CIVIL PRINCIPALITY",
     "part_en": null,
-    "words": 1300
+    "words": 1300,
+    "title_vi": "Về công quốc dân sự"
   },
   {
     "file": "11",
     "title_en": "CONCERNING THE WAY IN WHICH THE STRENGTH OF ALL PRINCIPALITIES OUGHT TO BE MEASURED",
     "part_en": null,
-    "words": 702
+    "words": 702,
+    "title_vi": "Về cách đánh giá sức mạnh của mọi công quốc"
   },
   {
     "file": "12",
     "title_en": "CONCERNING ECCLESIASTICAL PRINCIPALITIES",
     "part_en": null,
-    "words": 880
+    "words": 880,
+    "title_vi": "Về công quốc giáo hội"
   },
   {
     "file": "13",
     "title_en": "HOW MANY KINDS OF SOLDIERY THERE ARE, AND CONCERNING MERCENARIES",
     "part_en": null,
-    "words": 1969
+    "words": 1969,
+    "title_vi": "Có bao nhiêu loại quân và về lính đánh thuê"
   },
   {
     "file": "14",
     "title_en": "CONCERNING AUXILIARIES, MIXED SOLDIERY, AND ONE’S OWN",
     "part_en": null,
-    "words": 1379
+    "words": 1379,
+    "title_vi": "Về quân trợ chiến, quân hỗn hợp và quân của chính mình"
   },
   {
     "file": "15",
     "title_en": "THAT WHICH CONCERNS A PRINCE ON THE SUBJECT OF THE ART OF WAR",
     "part_en": null,
-    "words": 875
+    "words": 875,
+    "title_vi": "Những điều quân vương cần biết về nghệ thuật chiến tranh"
   },
   {
     "file": "16",
     "title_en": "CONCERNING THINGS FOR WHICH MEN, AND ESPECIALLY PRINCES, ARE PRAISED OR BLAMED",
     "part_en": null,
-    "words": 506
+    "words": 506,
+    "title_vi": "Về những điều khiến người ta, nhất là quân vương, được khen hay bị chê"
   },
   {
     "file": "17",
     "title_en": "CONCERNING LIBERALITY AND MEANNESS",
     "part_en": null,
-    "words": 804
+    "words": 804,
+    "title_vi": "Về sự hào phóng và sự keo kiệt"
   },
   {
     "file": "18",
     "title_en": "CONCERNING CRUELTY AND CLEMENCY, AND WHETHER IT IS BETTER TO BE LOVED THAN FEARED",
     "part_en": null,
-    "words": 1072
+    "words": 1072,
+    "title_vi": "Về sự tàn nhẫn và lòng nhân từ, và việc được yêu có tốt hơn bị sợ hay không"
   },
   {
     "file": "19",
     "title_en": "CONCERNING THE WAY IN WHICH PRINCES SHOULD KEEP FAITH",
     "part_en": null,
-    "words": 1260
+    "words": 1260,
+    "title_vi": "Về cách quân vương giữ lời hứa"
   },
   {
     "file": "20",
     "title_en": "THAT ONE SHOULD AVOID BEING DESPISED AND HATED",
     "part_en": null,
-    "words": 3575
+    "words": 3575,
+    "title_vi": "Về việc tránh bị khinh rẻ và căm ghét"
   },
   {
     "file": "21",
     "title_en": "ARE FORTRESSES, AND MANY OTHER THINGS TO WHICH PRINCES OFTEN RESORT, ADVANTAGEOUS OR HURTFUL?",
     "part_en": null,
-    "words": 1584
+    "words": 1584,
+    "title_vi": "Pháo đài và nhiều thứ khác quân vương thường dựa vào: lợi hay hại?"
   },
   {
     "file": "22",
     "title_en": "HOW A PRINCE SHOULD CONDUCT HIMSELF SO AS TO GAIN RENOWN",
     "part_en": null,
-    "words": 1472
+    "words": 1472,
+    "title_vi": "Quân vương nên xử sự thế nào để được nổi danh"
   },
   {
     "file": "23",
     "title_en": "CONCERNING THE SECRETARIES OF PRINCES",
     "part_en": null,
-    "words": 451
+    "words": 451,
+    "title_vi": "Về các thư ký của quân vương"
   },
   {
     "file": "24",
     "title_en": "HOW FLATTERERS SHOULD BE AVOIDED",
     "part_en": null,
-    "words": 728
+    "words": 728,
+    "title_vi": "Làm sao tránh khỏi bọn nịnh thần"
   },
   {
     "file": "25",
     "title_en": "WHY THE PRINCES OF ITALY HAVE LOST THEIR STATES",
     "part_en": null,
-    "words": 524
+    "words": 524,
+    "title_vi": "Vì sao các quân vương nước Ý đã mất quốc gia của mình"
   },
   {
     "file": "26",
     "title_en": "WHAT FORTUNE CAN EFFECT IN HUMAN AFFAIRS AND HOW TO WITHSTAND HER",
     "part_en": null,
-    "words": 1174
+    "words": 1174,
+    "title_vi": "Vận may tác động thế nào đến việc đời người và cách chống lại nó"
   },
   {
     "file": "27",
     "title_en": "AN EXHORTATION TO LIBERATE ITALY FROM THE BARBARIANS",
     "part_en": null,
-    "words": 3880
+    "words": 3880,
+    "title_vi": "Kêu gọi giải phóng nước Ý khỏi người man tộc"
   }
 ]

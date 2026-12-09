@@ -1,0 +1,30 @@
+<div class="reader-bar">
+  <a class="reader-back" href="/sach/{{slug}}/">← <span>{{title}}</span></a>
+  <div class="reader-tools">
+    <button type="button" class="tool" data-act="font-down" aria-label="Giảm cỡ chữ">A−</button>
+    <button type="button" class="tool" data-act="font-up" aria-label="Tăng cỡ chữ">A+</button>
+    <button type="button" class="tool" data-act="theme" aria-label="Đổi nền đọc">Nền</button>
+    <button type="button" class="tool" data-act="toc" aria-expanded="false" aria-controls="toc">Mục lục</button>
+  </div>
+  <div class="reader-progress" aria-hidden="true"><span></span></div>
+</div>
+
+<main id="main" class="reader">
+  <article class="prose">
+    <p class="chapter-kicker">{{kicker}}</p>
+    <h1 class="chapter-title">{{chapter_title}}</h1>
+    {{content}}
+  </article>
+  <nav class="chapter-nav" aria-label="Chuyển chương">
+    {{prev}}
+    {{next}}
+  </nav>
+</main>
+
+<aside class="toc-drawer" id="toc" hidden aria-label="Mục lục">
+  <div class="toc-drawer-head">
+    <p class="eyebrow">{{book_title}}</p>
+    <button type="button" class="tool" data-act="toc-close" aria-label="Đóng mục lục">Đóng</button>
+  </div>
+  <ol class="toc-list">{{toc}}</ol>
+</aside>

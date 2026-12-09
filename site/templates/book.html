@@ -1,0 +1,39 @@
+<main id="main" class="wrap book-page">
+  <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="/chu-de/{{topic_slug}}/">{{topic_name}}</a><span aria-hidden="true">/</span><span aria-current="page">{{title}}</span></nav>
+
+  <header class="book-head">
+    <div class="book-cover">
+      <img src="/sach/{{slug}}/cover.jpg" alt="Bìa sách {{title}}" width="1200" height="1800">
+    </div>
+    <div class="book-intro">
+      <p class="eyebrow">{{topic_name}}</p>
+      <h1>{{title}}</h1>
+      <p class="book-byline">{{author}} · {{year}}</p>
+      <p class="book-desc">{{description}}</p>
+      <div class="book-actions">
+        <a class="btn btn-primary" href="/epub/{{slug}}.epub" download>Tải EPUB</a>
+        <a class="btn btn-ghost" href="/sach/{{slug}}/{{first_href}}">Đọc online</a>
+      </div>
+      <p class="book-note">{{chapter_count}} chương · khoảng {{word_count}} từ tiếng Việt · EPUB 3</p>
+    </div>
+  </header>
+
+  <div class="book-body">
+    <section class="toc-block">
+      <h2>Mục lục</h2>
+      <ol class="toc-list">{{toc}}</ol>
+    </section>
+    <aside class="book-facts">
+      <h2>Ấn bản</h2>
+      <dl>
+        <div><dt>Nguyên tác</dt><dd><em>{{original_title}}</em></dd></div>
+        <div><dt>Tác giả</dt><dd>{{author}} ({{author_years}})</dd></div>
+        <div><dt>Năm</dt><dd>{{year}}</dd></div>
+        <div><dt>Bản dịch</dt><dd>{{translator}}, {{translation_year}}</dd></div>
+        <div><dt>Giấy phép</dt><dd>{{license}}</dd></div>
+        <div><dt>Nguồn</dt><dd><a href="{{source_url}}" rel="noopener">Project Gutenberg #{{source_id}}</a></dd></div>
+      </dl>
+      <p class="facts-note">Bản dịch do mô hình ngôn ngữ thực hiện theo từng khối, có bảng thuật ngữ, sau đó được biên tập. <a href="/nguon/">Cách làm và giới hạn</a>.</p>
+    </aside>
+  </div>
+</main>

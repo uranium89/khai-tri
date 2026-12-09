@@ -1,0 +1,91 @@
+/* Khai Tri — token giao dien.
+   Chi chua bien CSS. Moi selector khac thuoc style.css cua frontend.
+   Mac dinh la nen sang. [data-theme="dark"] ghi de phan mau. */
+
+:root {
+  /* Mau — nen sang */
+  --paper: #F7F2E8;
+  --surface: #EFE7D8;
+  --ink: #191713;
+  --muted: #5F574B;
+  --accent: #8C2E1E;
+  --accent-hover: #6F2317;
+  --accent-quiet: #E8D9CD;
+  --on-accent: #F7F2E8;
+  --rule: #D9CFBB;
+  --rule-strong: #C2B49A;
+  --focus: #8C2E1E;
+  --selection: #E8D9CD;
+
+  /* Chu */
+  --font-serif: "Lora", Georgia, "Times New Roman", serif;
+  --font-sans: "Be Vietnam Pro", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+  /* Thang chu: 14 / 16 / 19 / 23 / 28 / 32-42 */
+  --step-0: 0.875rem;
+  --step-1: 1rem;
+  --step-2: 1.1875rem;
+  --step-3: 1.4375rem;
+  --step-4: 1.75rem;
+  --step-5: clamp(2rem, 1.55rem + 2vw, 2.625rem);
+
+  /* Gian dong */
+  --leading-ui: 1.45;
+  --leading-tight: 1.15;
+  --leading-read: 1.65;
+
+  /* Do do chu tren trang doc. JS chi duoc ghi de --reading-size. */
+  --reading-size: 1.1875rem;
+  --reading-leading: 1.65;
+  --reading-space: 1.1em;
+  --reading-indent: 0;
+
+  /* Khoang cach */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  /* Do rong */
+  --measure: 68ch;
+  --shell: 72rem;
+  --shell-narrow: 46rem;
+  --gutter: clamp(1.25rem, 5vw, 3rem);
+
+  /* Hinh khoi */
+  --radius: 2px;
+  --rule-width: 1px;
+  --shadow: 0 1px 2px rgba(25, 23, 19, 0.06), 0 10px 28px -20px rgba(25, 23, 19, 0.35);
+  --tap: 44px;
+  --topbar: 3.5rem;
+
+  /* Chuyen dong */
+  --ease: cubic-bezier(0.2, 0.6, 0.2, 1);
+  --dur: 160ms;
+
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --paper: #131110;
+  --surface: #1E1B18;
+  --ink: #EEE6D6;
+  --muted: #A79D8B;
+  --accent: #D9775F;
+  --accent-hover: #E8907B;
+  --accent-quiet: #3A2620;
+  --on-accent: #131110;
+  --rule: #35302A;
+  --rule-strong: #4A423A;
+  --focus: #D9775F;
+  --selection: #3A2620;
+
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 12px 30px -22px rgba(0, 0, 0, 0.9);
+
+  color-scheme: dark;
+}

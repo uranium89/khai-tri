@@ -1,0 +1,10 @@
+.venv
+.tools
+.fonts
+.prompts
+logs
+dist
+books/.sources
+books/*/chapters/.chunks
+__pycache__
+*.pyc
