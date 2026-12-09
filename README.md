@@ -2,6 +2,8 @@
 
 Thư viện sách cổ điển bằng tiếng Việt. Đọc online, tải EPUB, miễn phí, không quảng cáo.
 
+**Đọc tại: https://khai-tri.vercel.app**
+
 Sách lấy từ Project Gutenberg (phạm vi công cộng). Bản dịch tiếng Việt do dự án thực hiện
 và phát hành theo CC BY-SA 4.0.
 

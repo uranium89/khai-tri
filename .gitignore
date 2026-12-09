@@ -10,3 +10,4 @@ books/*/chapters/.chunks/
 .prompts/
 .tools/
 .fonts/
+.env*
