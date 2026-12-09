@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "python3 tools/build.py",
+  "outputDirectory": "dist",
+  "framework": null,
+  "trailingSlash": true,
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [{"key": "Cache-Control", "value": "public, max-age=31536000, immutable"}]
+    },
+    {
+      "source": "/epub/(.*)",
+      "headers": [{"key": "Cache-Control", "value": "public, max-age=3600"}]
+    }
+  ]
+}

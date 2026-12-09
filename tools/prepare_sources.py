@@ -18,6 +18,7 @@ BOOKS: dict[str, dict] = {
     "the-law": {
         "pg": 44800,
         "start": r"^THE LAW \[1\]\s*$",
+        "stop": r"^INDEX\s*$",
         "mode": "single",
     },
     "the-crowd": {

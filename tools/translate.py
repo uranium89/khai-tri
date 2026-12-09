@@ -110,7 +110,7 @@ def translate_one(job: dict) -> tuple[str, bool, str]:
     prompt = build_prompt(job["book"], job["chapter_title"], job["part"], job["text"], out, job["glossary"])
     cmd = [
         "hermes", "-p", "default", "chat", "-q", prompt,
-        "--model", MODEL, "--max-turns", "4", "--reasoning", "low",
+        "--model", MODEL, "--max-turns", "8", "--reasoning", "low",
     ]
     t0 = time.time()
     try:

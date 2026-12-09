@@ -7,3 +7,6 @@ books/.sources/
 books/*/chapters/.chunks/
 *.pyc
 .vercel
+.prompts/
+.tools/
+.fonts/

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <link rel="stylesheet" href="/assets/fonts.css">
+  <link rel="stylesheet" href="/assets/tokens.css">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#F7F2E8">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:type" content="{{og_type}}">
+  <meta property="og:locale" content="vi_VN">
+  <script>try{var t=localStorage.getItem("kt-theme");document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
+  {{head}}
+</head>
+<body class="{{body_class}}">
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+  <header class="site-header">
+    <a class="wordmark" href="/" aria-label="Khai Trí, về trang chủ">
+      <span class="wordmark-mark" aria-hidden="true">KT</span>
+      <span class="wordmark-text">Khai Trí</span>
+    </a>
+    <nav class="site-nav" aria-label="Chính">
+      <a href="/sach/">Sách</a>
+      <a href="/chu-de/kinh-te/">Kinh tế</a>
+      <a href="/chu-de/tam-ly/">Tâm lý</a>
+      <a href="/chu-de/lich-su/">Lịch sử</a>
+      <a href="/gioi-thieu/">Giới thiệu</a>
+    </nav>
+  </header>
+  {{body}}
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-brand">Khai Trí</p>
+      <p class="footer-line">Sách cổ điển Việt ngữ, miễn phí và không quảng cáo.</p>
+      <p class="footer-links"><a href="/nguon/">Nguồn và giấy phép</a><a href="/gioi-thieu/">Cách làm bản dịch</a><a href="https://github.com/uranium89/khai-tri">Mã nguồn</a></p>
+      <p class="footer-fine">Văn bản gốc thuộc phạm vi công cộng. Bản dịch phát hành theo CC BY-SA 4.0.</p>
+    </div>
+  </footer>
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>
