@@ -1,0 +1,13 @@
+crowd = đám đông
+psychological crowd = đám đông tâm lý
+race = chủng tộc (cách dùng thế kỷ 19, giữ nguyên, không làm mềm)
+prestige = uy tín
+suggestion = ám thị
+contagion = lây nhiễm
+affirmation = khẳng định
+repetition = lặp lại
+idea = ý tưởng
+sentiment = tình cảm
+moral = luân lý
+institution = thiết chế
+mob = đám đông hỗn loạn

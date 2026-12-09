@@ -1,0 +1,11 @@
+prince = quân vương
+principality = lãnh địa quân vương
+state = quốc gia
+fortune = vận may
+virtù = bản lĩnh
+mercenaries = lính đánh thuê
+auxiliaries = lính trợ chiến
+arms = binh lực
+people = dân chúng
+nobles = quý tộc
+fortress = pháo đài

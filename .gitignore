@@ -1,0 +1,9 @@
+dist/
+.venv/
+logs/
+__pycache__/
+.DS_Store
+books/.sources/
+books/*/chapters/.chunks/
+*.pyc
+.vercel

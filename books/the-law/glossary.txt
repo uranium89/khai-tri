@@ -1,0 +1,12 @@
+law = luật, pháp luật
+legal plunder = cướp bóc hợp pháp
+personality = nhân vị
+liberty = tự do
+property = tài sản
+faculties = năng lực
+collective force = sức mạnh tập thể
+legal defense = phòng vệ hợp pháp
+justice = công lý
+iniquity = bất công
+spoliation = tước đoạt
+public force = sức mạnh công
