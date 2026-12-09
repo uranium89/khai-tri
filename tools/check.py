@@ -92,8 +92,9 @@ def check_dist() -> tuple[list[str], dict]:
             if not resolved.exists():
                 errors.append(f"{rel}: link gãy {target}")
     epubs = sorted((DIST / "epub").glob("*.epub")) if (DIST / "epub").exists() else []
-    if len(epubs) != 3:
-        errors.append(f"có {len(epubs)} epub, cần 3")
+    expected = len(list(BOOKS.glob("*/book.json")))
+    if len(epubs) != expected:
+        errors.append(f"có {len(epubs)} epub, cần {expected}")
     for epub in epubs:
         for problem in check_epub(epub):
             errors.append(f"{epub.name}: {problem}")
@@ -118,7 +119,7 @@ def main() -> int:
         if len(errors) > 40:
             print(f"  ... và {len(errors) - 40} lỗi nữa")
         return 1
-    print(f"PASS: 3 sách, {stats.get('html')} trang, {stats.get('epub')} epub, link và hợp đồng đạt")
+    print(f"PASS: {len(list(BOOKS.glob('*/book.json')))} sách, {stats.get('html')} trang, {stats.get('epub')} epub, link và hợp đồng đạt")
     return 0
 
 

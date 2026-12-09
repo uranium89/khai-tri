@@ -32,11 +32,17 @@ BOOKS: dict[str, dict] = {
         "stop": r"^THE LIFE OF CASTRUCCIO",
         "mode": "prince",
     },
+    "dream-psychology": {
+        "pg": 15489,
+        "start": r"^DREAM PSYCHOLOGY\s*$",
+        "mode": "roman",
+    },
 }
 
 HEAD_BOOK = re.compile(r"^BOOK [IVX]+\.?\s*$")
 HEAD_CHAPTER = re.compile(r"^CHAPTER [IVX]+\.?\s*$")
 HEAD_INTRO = re.compile(r"^INTRODUCTION\. THE ERA OF CROWDS\.\s*$")
+HEAD_ROMAN = re.compile(r"^[IVX]{1,5}\s*$")
 PAGE_NO = re.compile(r"^\{\d+\}\s*$")
 FOOTNOTE_REF = re.compile(r"\[\d+\]")
 XML_JUNK = re.compile(r"<[^>]+>")
@@ -244,7 +250,36 @@ def parse_prince(lines: list[str]) -> tuple[list[dict], list[str]]:
     return meta, texts
 
 
-PARSERS = {"single": parse_single, "crowd": parse_crowd, "prince": parse_prince}
+def parse_roman(lines: list[str]) -> tuple[list[dict], list[str]]:
+    meta: list[dict] = []
+    texts: list[str] = []
+    cur_title: str | None = None
+    cur: list[str] = []
+    i = 0
+
+    def flush() -> None:
+        nonlocal cur
+        if cur_title is not None and join_paragraphs(cur).strip():
+            meta.append({"title_en": cur_title, "part_en": None})
+            texts.append(join_paragraphs(cur))
+        cur = []
+
+    while i < len(lines):
+        raw = clean_line(lines[i]).strip()
+        if HEAD_ROMAN.match(raw):
+            title, nxt = take_heading_title(lines, i + 1)
+            if title:
+                flush()
+                cur_title = title
+                i = nxt
+                continue
+        cur.append(lines[i])
+        i += 1
+    flush()
+    return meta, texts
+
+
+PARSERS = {"single": parse_single, "crowd": parse_crowd, "prince": parse_prince, "roman": parse_roman}
 
 
 def main() -> int:

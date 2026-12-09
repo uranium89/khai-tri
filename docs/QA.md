@@ -69,3 +69,19 @@ Người chạy: orchestrator, trên máy local, ngày 09/12/2026. Mọi kết q
 - Đây là bản dịch có trợ giúp mô hình ngôn ngữ, chưa qua biên tập viên chuyên nghiệp.
 - Một số chú thích của bản tiếng Anh đã bị lược bỏ.
 - EPUB chưa được kiểm bằng `epubcheck` chính thức trong phiên này.
+
+## 7. Bổ sung Sprint 02: Tâm lý học giấc mơ
+
+| Hạng mục | Cách kiểm | Kết quả |
+|---|---|---|
+| Hợp đồng toàn site | `python3 tools/check.py` | **PASS**: 4 sách, 62 trang, 4 epub |
+| Kiểm thử EPUB | `python3 -m unittest discover -s tests` | 8/8 OK |
+| Số chương sách mới | `chapters/index.json` | 9 chương, 65.118 từ |
+| Tỉ lệ đoạn và từ | so với bản gốc từng chương | 0.9 đến 1.3, không chương nào lệch |
+| Mục lục trang sách | `curl /sach/dream-psychology/` | 9 mục |
+| Trang chủ | `curl /` | 4 thẻ sách, dòng "4 cuốn · 51 chương" |
+| Chủ đề Tâm lý | `curl /chu-de/tam-ly/` | 2 thẻ |
+| Trang chương | `curl .../chuong-04.html` | 200, tiêu đề đúng |
+| EPUB | `ls -lh` | 180K |
+| Chú thích bản tiếng Anh | lọc ở build | không còn cụm "Burd", "tr. 297" |
+| `epubcheck` | không chạy | vẫn thiếu JRE, giữ nguyên giới hạn của 0.1.0 |

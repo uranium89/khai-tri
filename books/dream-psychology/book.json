@@ -1,0 +1,56 @@
+{
+  "slug": "dream-psychology",
+  "title": "Tâm lý học giấc mơ",
+  "original_title": "Dream Psychology: Psychoanalysis for Beginners",
+  "author": "Sigmund Freud",
+  "author_years": "1856–1939",
+  "year": 1920,
+  "topic": "tam-ly",
+  "description": "Freud mở cánh cửa vào giấc mơ như con đường dẫn tới vô thức. Giấc mơ là một điều ước bị dồn nén, nhưng bị kiểm duyệt nên phải cải trang. Bản nhập môn do chính Freud viết cho người đọc phổ thông, không cần nền tâm lý học.",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": 15489,
+    "url": "https://www.gutenberg.org/ebooks/15489"
+  },
+  "translator": "Khai Trí",
+  "translation_year": 2026,
+  "license": "CC BY-SA 4.0",
+  "chapters": [
+    {
+      "file": "01",
+      "title": "Giấc mơ có ý nghĩa"
+    },
+    {
+      "file": "02",
+      "title": "Cơ chế của giấc mơ"
+    },
+    {
+      "file": "03",
+      "title": "Vì sao giấc mơ ngụy trang điều ước"
+    },
+    {
+      "file": "04",
+      "title": "Phân tích giấc mơ"
+    },
+    {
+      "file": "05",
+      "title": "Tình dục trong giấc mơ"
+    },
+    {
+      "file": "06",
+      "title": "Điều ước trong giấc mơ"
+    },
+    {
+      "file": "07",
+      "title": "Chức năng của giấc mơ"
+    },
+    {
+      "file": "08",
+      "title": "Tiến trình sơ cấp và thứ cấp: thoái lui"
+    },
+    {
+      "file": "09",
+      "title": "Vô thức, ý thức và hiện thực"
+    }
+  ]
+}

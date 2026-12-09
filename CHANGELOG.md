@@ -2,6 +2,21 @@
 
 Theo [Keep a Changelog](https://keepachangelog.com/vi/1.1.0/). Dự án dùng [SemVer](https://semver.org/lang/vi/).
 
+## [0.2.0] - 2026-12-09
+
+### Thêm
+
+- *Tâm lý học giấc mơ* của Sigmund Freud (1920), 9 chương, khoảng 65.100 từ.
+  Nguồn Project Gutenberg #15489. Chủ đề Tâm lý giờ có 2 sách.
+- Bìa mới 1200x1800 cho sách thứ tư.
+- Mục 11 trong `docs/BRIEF.md` ghi rõ phạm vi bổ sung.
+
+### Sửa
+
+- `tools/check.py` không còn giả định đúng 3 EPUB; kiểm theo số sách thật.
+- Trang chủ và trang Giới thiệu đổi từ "ba cuốn" sang "bốn cuốn".
+- `tools/translate.py` mặc định dịch cả 4 sách khi không truyền `--book`.
+
 ## [0.1.0] - 2026-12-09
 
 Bản đầu tiên. Thư viện chạy được, có nội dung đọc và tải về.
